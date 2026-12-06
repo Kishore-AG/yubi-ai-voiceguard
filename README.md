@@ -40,4 +40,4 @@ A duplicate-aware grouped holdout on 2,741 Nemotron prompt/response texts scored
 
 ## Repository map
 
-`src/voiceguard/` contains validation, post-call, streaming, and dependency-free inference modules; `scripts/` contains training, parity, benchmark, and release checks; `models/` contains the exported runtime model and training artifact; `tests/` contains automated checks; `docs/` contains contracts, phase reports, decisions, and benchmark evidence; `notebooks/` contains dataset EDA. `SUBMISSION.md` is a draft pending candidate and repository details.
+`src/voiceguard/` contains validation, post-call, streaming, and dependency-free inference modules; `scripts/` contains training, parity, benchmark, and release checks; `models/` contains the exported runtime model; the training-only artifact stays local; `tests/` contains automated checks; `docs/` contains contracts, phase reports, decisions, and benchmark evidence; `notebooks/` contains dataset EDA. `SUBMISSION.md` is a draft pending candidate details and the final frozen commit SHA.
