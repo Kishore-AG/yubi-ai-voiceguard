@@ -1,0 +1,1 @@
+{"call_id":"demo-call-001","complete":true,"turns":[{"turn_id":"turn-1","sequence":1,"speaker":"user","text":"Thank you","timestamp_seconds":0.0},{"turn_id":"turn-2","sequence":2,"speaker":"assistant","text":"You are welcome.","timestamp_seconds":1.1}]}

@@ -1,0 +1,46 @@
+{
+  "dataset": "Nemotron metadata.csv",
+  "unit": "prompt/response text; connected groups join source row IDs and normalized duplicate utterances",
+  "samples": 2741,
+  "unique_source_rows": 1928,
+  "connected_groups": 1915,
+  "train_samples": 2196,
+  "test_samples": 545,
+  "random_state": 42,
+  "grouped_split": true,
+  "group_overlap_count": 0,
+  "model": "word TF-IDF 1-2 grams + balanced LogisticRegression",
+  "sklearn_version": "1.6.1",
+  "accuracy": 0.6972477064220184,
+  "labels": {
+    "safe": {
+      "precision": 0.6900369003690037,
+      "recall": 0.6977611940298507,
+      "f1": 0.6938775510204082,
+      "support": 268
+    },
+    "unsafe": {
+      "precision": 0.7043795620437956,
+      "recall": 0.6967509025270758,
+      "f1": 0.7005444646098004,
+      "support": 277
+    }
+  },
+  "confusion_matrix_safe_unsafe": [
+    [
+      187,
+      81
+    ],
+    [
+      84,
+      193
+    ]
+  ],
+  "elapsed_seconds": 0.614,
+  "limitations": [
+    "synthetic labels",
+    "one random grouped holdout, no official split",
+    "text only",
+    "not real-call validation"
+  ]
+}

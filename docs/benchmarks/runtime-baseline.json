@@ -1,0 +1,8 @@
+{
+  "environment": {"python": "3.11.9", "platform": "Windows-10-10.0.26300-SP0", "processor": "Intel64 Family 6 Model 165", "logical_cpu_count": 8},
+  "assumptions": {"turns_per_call": 2, "audio": false, "concurrency": 1, "input": "short synthetic neutral text", "daily_target_calls": 100000, "average_calls_per_second": 1.1574074074074074},
+  "runs": [
+    {"calls": 1000, "turns": 2000, "elapsed_seconds": 0.1384, "calls_per_second": 7224.79, "call_latency_ms_p50": 0.085, "call_latency_ms_p95": 0.259, "call_latency_ms_max": 3.457, "target_average_calls_per_second": 1.157, "ten_x_average_target_calls_per_second": 11.574},
+    {"calls": 10000, "turns": 20000, "elapsed_seconds": 1.6615, "calls_per_second": 6018.55, "call_latency_ms_p50": 0.085, "call_latency_ms_p95": 0.319, "call_latency_ms_max": 14.019, "target_average_calls_per_second": 1.157, "ten_x_average_target_calls_per_second": 11.574}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fixture_type": "foundation_smoke",
+  "fixture_id": "synthetic-foundation-001",
+  "events": [
+    {"kind": "placeholder", "sequence": 1},
+    {"kind": "placeholder", "sequence": 2}
+  ]
+}
